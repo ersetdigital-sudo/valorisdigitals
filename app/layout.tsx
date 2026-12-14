@@ -27,8 +27,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="id" className={`${kanit.variable} ${work.variable}`}>
       <body>
+        <link rel="preload" as="image" href="/hero/vd-art.webp" />
         {children}
-        <Script src="/valorisdigitals.js?v=2" strategy="afterInteractive" />
+        <Script src="/valorisdigitals.js?v=3" strategy="afterInteractive" />
       </body>
     </html>
   );
